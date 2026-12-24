@@ -1,0 +1,15 @@
+name,correct,total
+Random Forest,850,1000
+XGBoost,920,1000
+Neural Network,950,1000
+SVM,780,1000
+Decision Tree,410,500
+Transformer,0,0
+Logistic Regression,870,1000
+KNN,760,1000
+LightGBM,940,1000
+CatBoost,930,1000
+Model A,abc,1000
+Model B,1200,1000
+Model C,-50,1000
+Model D,,1000
