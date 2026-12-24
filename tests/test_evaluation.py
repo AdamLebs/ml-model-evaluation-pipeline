@@ -1,4 +1,9 @@
-from src.evaluate import calculate_accuracy
+from src.evaluate import (
+    calculate_accuracy,
+    calculate_precision,
+    calculate_recall,
+    calculate_f1_score,
+)
 
 
 def test_accuracy():
