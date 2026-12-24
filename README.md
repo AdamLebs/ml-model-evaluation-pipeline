@@ -182,3 +182,8 @@ University of Béjaïa, Algeria
 
 Interested in machine learning, deep learning, computer vision
 and production-ready AI applications.
+
+[![Python Tests](https://github.com/AdamLebs/ml-model-evaluation-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/AdamLebs/ml-model-evaluation-pipeline/actions/workflows/tests.yml)
+
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Testing](https://img.shields.io/badge/Testing-pytest-orange)
